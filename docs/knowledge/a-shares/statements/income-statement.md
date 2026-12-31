@@ -1,7 +1,7 @@
 ---
 title: 利润表
 market: A股
-category: 三大表
+category: 财务报表
 tags: [财报, 三大表, 盈利指标]
 created: 2026-10-05
 updated: 2026-10-05
@@ -60,4 +60,8 @@ source_qa: []
 
 ## 相关答疑
 
-（暂无，等待首次提问）
+<!-- sync -->
+
+暂无关联答疑。
+
+<!-- /sync -->

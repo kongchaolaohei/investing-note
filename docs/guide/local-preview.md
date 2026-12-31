@@ -21,12 +21,13 @@ mkdocs serve
 ## 提交前自检
 
 ```bash
+python scripts/sync.py --check
 mkdocs build --strict
 ```
 
-`--strict` 下任何 WARNING（死链、nav 缺页、PDF 路径错误）都会使构建失败——CI 用同样标准，本地过了再推送。
+`--strict` 下构建出现 WARNING 就会失败。导航漏登可能只产生 INFO，因此另用同步脚本检查。若索引过期，运行 `python scripts/sync.py` 后重新核对。
 
 ## 常见问题
 
 - **中文文件名报错/链接断**：确认链接使用相对路径且与磁盘文件名完全一致（含大小写与全角字符）。
-- **新增页面没出现在导航**：`mkdocs.yml` 的 `nav` 需手工登记，见 [conventions.md §5](conventions.md)。
+- **新增页面没出现在导航**：`mkdocs.yml` 的 `nav` 需手工登记，见 [conventions.md §6](conventions.md)。

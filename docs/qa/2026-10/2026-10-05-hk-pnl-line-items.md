@@ -5,6 +5,7 @@ market: 港股
 related_entries:
   - knowledge/hk-stocks/statements/income-statement.md
   - knowledge/hk-stocks/statements/index.md
+related_companies: [中国食品]
 related_filings:
   - filings/中国食品/2025中国食品年报.pdf
 status: 已归档
@@ -45,5 +46,17 @@ status: 已归档
 ## 延伸
 
 - 术语对照与港股年报整体结构见词条 [港股财报结构](../../knowledge/hk-stocks/statements/index.md)。
-- 本次提问后已同步补充该年报的"快速阅读要点"：[财报档案](../../filings/index.md)。
+- [中国食品 2025 年报速读](../../companies/中国食品/reports/2025-annual.md)。
 - 后续可单独展开的词条：其他全面收益（OCI）、每股基本/摊薄盈利的区别、非控股权益。
+
+## 关联资料
+
+<!-- sync -->
+
+相关词条 · [港股综合损益表](../../knowledge/hk-stocks/statements/income-statement.md)、[港股财报结构](../../knowledge/hk-stocks/statements/index.md)
+
+公司研究 · [中国食品](../../companies/中国食品/index.md)
+
+财报原件 · [2025中国食品年报.pdf](../../filings/中国食品/2025中国食品年报.pdf)
+
+<!-- /sync -->

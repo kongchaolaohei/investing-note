@@ -6,6 +6,7 @@ related_entries:
   - knowledge/hk-stocks/statements/deferred-tax-assets.md
   - knowledge/hk-stocks/statements/prepayments.md
   - knowledge/hk-stocks/statements/index.md
+related_companies: [中国食品]
 related_filings:
   - filings/中国食品/2025中国食品年报.pdf
 status: 已归档
@@ -47,3 +48,15 @@ DTA 的确认有门槛——只有"很有可能"未来有足够应税利润可�
 
 - 展开见词条：[递延税项资产](../../knowledge/hk-stocks/statements/deferred-tax-assets.md)、[预付款项](../../knowledge/hk-stocks/statements/prepayments.md)。
 - 可后续展开的概念：递延税项负债与有效税率调节表、合同负债（负债方的"镜像"科目）、流动/非流动划分的完整规则（营业周期概念）。
+
+## 关联资料
+
+<!-- sync -->
+
+相关词条 · [递延税项资产](../../knowledge/hk-stocks/statements/deferred-tax-assets.md)、[预付款项](../../knowledge/hk-stocks/statements/prepayments.md)、[港股财报结构](../../knowledge/hk-stocks/statements/index.md)
+
+公司研究 · [中国食品](../../companies/中国食品/index.md)
+
+财报原件 · [2025中国食品年报.pdf](../../filings/中国食品/2025中国食品年报.pdf)
+
+<!-- /sync -->

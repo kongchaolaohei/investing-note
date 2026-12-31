@@ -3,6 +3,7 @@ title: （问题一句话摘要）
 date: YYYY-MM-DD
 market: A股                # A股 | 港股 | 通用
 related_entries: []
+related_companies: []
 related_filings: []
 status: 已归档
 ---
@@ -24,3 +25,8 @@ status: 已归档
 ## 延伸
 
 （可选：由此产生的后续问题、待办、相关阅读。）
+
+## 关联资料
+
+<!-- sync -->
+<!-- /sync -->

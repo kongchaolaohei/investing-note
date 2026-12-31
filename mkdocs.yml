@@ -1,5 +1,5 @@
 site_name: 投资笔记
-site_description: 个人投资知识字典与答疑笔记（A股 / 港股）
+site_description: 公司研究、知识字典与财报答疑（A股 / 港股）
 site_url: https://kongchaolaohei.github.io/investing-note/
 repo_url: https://github.com/kongchaolaohei/investing-note
 repo_name: kongchaolaohei/investing-note
@@ -59,30 +59,41 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
+  - 知识字典:
+      - 按主题查找: knowledge/index.md
+      - 财务报表:
+          - 三大表总览: knowledge/a-shares/statements/index.md
+          - 资产负债表: knowledge/a-shares/statements/balance-sheet.md
+          - 利润表: knowledge/a-shares/statements/income-statement.md
+          - 现金流量表: knowledge/a-shares/statements/cash-flow-statement.md
+          - 港股财报结构: knowledge/hk-stocks/statements/index.md
+          - 港股综合损益表: knowledge/hk-stocks/statements/income-statement.md
+      - 会计科目:
+          - 合约负债: knowledge/hk-stocks/statements/contract-liabilities.md
+          - 关联公司欠款: knowledge/hk-stocks/statements/related-party-balances.md
+          - 递延税项资产: knowledge/hk-stocks/statements/deferred-tax-assets.md
+          - 预付款项: knowledge/hk-stocks/statements/prepayments.md
+      - 按市场查找:
+          - 通用概念: knowledge/shared/index.md
+          - A股: knowledge/a-shares/index.md
+          - 港股: knowledge/hk-stocks/index.md
+      - 指标学习计划:
+          - A股: knowledge/a-shares/indicators/index.md
+          - 港股: knowledge/hk-stocks/indicators/index.md
+  - 公司研究:
+      - 九项研究方法: companies/index.md
+      - 中国食品:
+          - 公司分析: companies/中国食品/index.md
+          - 2025 年报速读: companies/中国食品/reports/2025-annual.md
+  - 答疑笔记:
+      - 全部问题: qa/index.md
+      - 2026 年 10 月:
+          - 合约负债与压货: qa/2026-10/2026-10-05-hk-contract-liabilities.md
+          - 关联公司欠款: qa/2026-10/2026-10-05-hk-related-party-balances.md
+          - 递延税项与预付款: qa/2026-10/2026-10-05-hk-deferred-tax-and-prepayments.md
+          - 损益表勾稽关系: qa/2026-10/2026-10-05-hk-pnl-line-items.md
+  - 财报档案: filings/index.md
   - 使用指南:
       - 提问工作流: guide/workflow.md
       - 写作规范: guide/conventions.md
       - 本地预览: guide/local-preview.md
-  - 知识字典:
-      - 总览: knowledge/index.md
-      - 通用概念: knowledge/shared/index.md
-      - A股:
-          - 模块导航: knowledge/a-shares/index.md
-          - 三大表:
-              - 三大表总览: knowledge/a-shares/statements/index.md
-              - 资产负债表: knowledge/a-shares/statements/balance-sheet.md
-              - 利润表: knowledge/a-shares/statements/income-statement.md
-              - 现金流量表: knowledge/a-shares/statements/cash-flow-statement.md
-          - 其他指标: knowledge/a-shares/indicators/index.md
-      - 港股:
-          - 模块导航: knowledge/hk-stocks/index.md
-          - 财报结构:
-              - 港股财报结构: knowledge/hk-stocks/statements/index.md
-              - 港股综合损益表: knowledge/hk-stocks/statements/income-statement.md
-              - 递延税项资产: knowledge/hk-stocks/statements/deferred-tax-assets.md
-              - 预付款项: knowledge/hk-stocks/statements/prepayments.md
-              - 关联公司欠款: knowledge/hk-stocks/statements/related-party-balances.md
-              - 合约负债: knowledge/hk-stocks/statements/contract-liabilities.md
-          - 其他指标: knowledge/hk-stocks/indicators/index.md
-  - 答疑笔记: qa/index.md
-  - 财报档案: filings/index.md

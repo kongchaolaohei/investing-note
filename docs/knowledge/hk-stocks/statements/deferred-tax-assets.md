@@ -1,7 +1,7 @@
 ---
 title: 递延税项资产
 market: 港股
-category: 财报结构
+category: 会计科目
 tags: [财报, 三大表]
 created: 2026-10-05
 updated: 2026-10-05
@@ -53,4 +53,8 @@ source_qa:
 
 ## 相关答疑
 
-- 2026-10-05 [递延税项资产是什么？预付款项为何流动/非流动都出现？](../../../qa/2026-10/2026-10-05-hk-deferred-tax-and-prepayments.md)
+<!-- sync -->
+
+- 2026-10-05 · [递延税项资产是什么？预付款项为何在流动与非流动资产都出现？](../../../qa/2026-10/2026-10-05-hk-deferred-tax-and-prepayments.md)
+
+<!-- /sync -->
